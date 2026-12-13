@@ -4,7 +4,7 @@ Live site: **https://india.visaphoto1tap.com/**
 
 | Path | Purpose |
 |------|---------|
-| `index.html` | Landing with live iPhone App Store download |
+| `index.html` | Landing with App Store (iPhone) and Google Play (Android) downloads |
 | `privacy.html` | Privacy policy (linked from App Store Connect) |
 | `sitemap.xml` / `robots.txt` | SEO |
 | `VisaPhotoApps/Marketing/India/xiaohongshu/` | Xiaohongshu post previews & export scripts |
